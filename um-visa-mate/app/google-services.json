@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "901516416113",
+    "project_id": "umvisamate-93d7e",
+    "storage_bucket": "umvisamate-93d7e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:901516416113:android:2cbb279cba0cd7099b77d0",
+        "android_client_info": {
+          "package_name": "com.example.umvisamate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJWLswwwjd-nRQNSWRABveuIZ3_waFyd8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

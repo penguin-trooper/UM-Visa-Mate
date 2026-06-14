@@ -1,0 +1,7 @@
+{
+  "name": "UM Visa Mate",
+  "description": "Student dashboard for visa application tracking and document submission.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

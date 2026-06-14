@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/app/src/main/java/com/um/visamate/data/models/User.kt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/app/src/main/java/com/um/visamate/data/models/User.kt" />
+              <option name="originalContent" value="package com.um.visamate.data.models&#10;&#10;import java.util.UUID&#10;&#10;// User model&#10;// Fields: id, name, role&#10;// Used across auth, RBAC, and FakeDatabase&#10;&#10;data class User(&#10;    val id: String = UUID.randomUUID().toString(),&#10;    val name: String,&#10;    val email: String? = null,&#10;    val role: Role&#10;)&#10;" />
+              <option name="updatedContent" value="package com.um.visamate.data.models&#10;&#10;import java.util.UUID&#10;&#10;// User model&#10;// Fields: id, name, role&#10;// Used across auth, RBAC, and FakeDatabase&#10;&#10;data class User(&#10;    val id: String = UUID.randomUUID().toString(),&#10;    val name: String,&#10;    val email: String? = null,&#10;    val role: Role&#10;)&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
